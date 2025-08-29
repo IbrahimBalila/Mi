@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerConnect - Job Recruitment Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>  
+      <link rel="stylesheet" href="./mainCSS.css">
+
+
+</head>
+<body class="bodyBC font-sans">
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button id="languageToggle" class="bg-blue-500 text-white p-3 rounded-full shadow-lg hover:bg-blue-600 transition">
+            <i class="fas fa-language"></i>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-bxs shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img class="h-8 w-auto" src="https://via.placeholder.com/150x50?text=CareerConnect" alt="Logo">
+                    </div>
+                    <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                        <a href="#" class="nav-link border-blue-500 text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium" id="homeLink">
+                            Home
+                        </a>
+                        <a href="#" class="nav-link border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium" id="jobsLink">
+                            Jobs
+                        </a>
+                        <a href="#" class="nav-link border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium" id="companiesLink">
+                            Companies
+                        </a>
+                        <a href="#" class="nav-link border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium" id="aboutLink">
+                            About
+                        </a>
+                    </div>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:items-center space-x-4">
+                    <button id="jobSeekerLoginBtn" class="text-blue-600 hover:text-blue-800 px-3 py-2 rounded-md text-sm font-medium">
+                        Job Seeker Login
+                    </button>
+                    <button id="employerLoginBtn" class="bg-blue-600 hover:teal text-white px-4 py-2 rounded-md text-sm font-medium">
+                        Employer Login
+                    </button>
+                </div>
+                <div class="-mr-2 flex items-center sm:hidden">
+                    <button type="button" id="mobileMenuBtn" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="hidden sm:hidden" id="mobileMenu">
+            <div class="pt-2 pb-3 space-y-1">
+                <a href="#" class="bg-blue-50 border-blue-500 text-blue-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Home</a>
+                <a href="#" class="border-transparent text-gray-500 hover:bodyBChover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Jobs</a>
+                <a href="#" class="border-transparent text-gray-500 hover:bodyBChover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Companies</a>
+                <a href="#" class="border-transparent text-gray-500 hover:bodyBChover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">About</a>
+                <div class="mt-4 px-4 space-y-2">
+                    <button class="w-full text-center text-blue-600 hover:text-blue-800 px-3 py-2 rounded-md text-base font-medium">
+                        Job Seeker Login
+                    </button>
+                    <button class="w-full text-center bg-blue-600 hover:teal text-white px-4 py-2 rounded-md text-base font-medium">
+                        Employer Login
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="teal text-white">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 lg:py-24">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-8 items-center">
+                <div>
+                    <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl mb-4" id="heroTitle">
+                        Find Your Dream Job Today
+                    </h1>
+                    <p class="text-xl text-blue-100 max-w-3xl mb-8" id="heroSubtitle">
+                        Join thousands of companies and job seekers connecting through our platform. Whether you're hiring or looking for work, we've got you covered.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                        <button id="jobSeekerRegisterBtn" class="bg-bxs bg-blue-800  hover:bg-blue-900 px-6 py-3 rounded-md text-lg font-medium">
+                            Job Seeker - Register
+                        </button>
+                        <button id="employerRegisterBtn" class="bg-blue-800 hover:bg-blue-900 px-6 py-3 rounded-md text-lg font-medium">
+                            Employer - Register
+                        </button>
+                    </div>
+                </div>
+                <div class="mt-12 lg:mt-0">
+                    <img src="https://dubai555.com/uploads/images/c25e43d8f535ab451b615d0596c944f5.jpg" alt="Hero Image" class="rounded-lg shadow-xl">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Job Search Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="bg-bxs shadow rounded-lg p-6">
+            <h2 class="text-2xl font-bold text-gray-900 mb-6" id="searchTitle">Find Your Next Opportunity</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div>
+                    <label for="jobTitle" class="block text-sm font-medium text-gray-700 mb-1">Job Title</label>
+                    <input type="text" id="jobTitle" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500" placeholder="e.g. Web Developer">
+                </div>
+                <div>
+                    <label for="location" class="block text-sm font-medium text-gray-700 mb-1">Location</label>
+                    <input type="text" id="location" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500" placeholder="e.g. Dubai">
+                </div>
+                <div>
+                    <label for="jobType" class="block text-sm font-medium text-gray-700 mb-1">Job Type</label>
+                    <select id="jobType" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500">
+                        <option value="">All Types</option>
+                        <option value="full-time">Full-time</option>
+                        <option value="part-time">Part-time</option>
+                        <option value="contract">Contract</option>
+                        <option value="remote">Remote</option>
+                        <option value="internship">Internship</option>
+                    </select>
+                </div>
+                <div class="flex items-end">
+                    <button id="searchJobsBtn" class="w-full bg-blue-600 hover:teal text-white px-4 py-2 rounded-md">
+                        Search Jobs
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Jobs Section -->
+    <div class="bodyBCpy-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-2xl font-bold text-gray-900" id="featuredJobsTitle">Featured Jobs</h2>
+                <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">View all jobs →</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Job Card 1 -->
+                <div class="job-card bg-bxs rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out">
+                    <div class="p-6">
+                        <div class="flex items-start justify-between">
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900">Senior Frontend Developer</h3>
+                                <p class="text-blue-600 mt-1">TechSolutions Inc.</p>
+                            </div>
+                            <img src="https://via.placeholder.com/50x50?text=TS" alt="Company Logo" class="h-10 w-10 rounded-full">
+                        </div>
+                        <div class="mt-4">
+                            <div class="flex items-center text-sm text-gray-500 mb-2">
+                                <i class="fas fa-map-marker-alt mr-2"></i>
+                                <span>Dubai, UAE (Remote)</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500 mb-2">
+                                <i class="fas fa-briefcase mr-2"></i>
+                                <span>Full-time</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="fas fa-money-bill-wave mr-2"></i>
+                                <span>$5,000 - $7,000/month</span>
+                            </div>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-gray-100">
+                            <p class="text-sm text-gray-600 line-clamp-2">We're looking for an experienced frontend developer with strong React skills to join our growing team. You'll work on building responsive web applications for our global clients.</p>
+                        </div>
+                        <div class="mt-6">
+                            <button class="w-full bg-blue-600 hover:teal text-white px-4 py-2 rounded-md">
+                                Apply Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Job Card 2 -->
+                <div class="job-card bg-bxs rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out">
+                    <div class="p-6">
+                        <div class="flex items-start justify-between">
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900">Marketing Manager</h3>
+                                <p class="text-blue-600 mt-1">Global Brands LLC</p>
+                            </div>
+                            <img src="https://via.placeholder.com/50x50?text=GB" alt="Company Logo" class="h-10 w-10 rounded-full">
+                        </div>
+                        <div class="mt-4">
+                            <div class="flex items-center text-sm text-gray-500 mb-2">
+                                <i class="fas fa-map-marker-alt mr-2"></i>
+                                <span>Abu Dhabi, UAE</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500 mb-2">
+                                <i class="fas fa-briefcase mr-2"></i>
+                                <span>Full-time</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="fas fa-money-bill-wave mr-2"></i>
+                                <span>$4,500 - $6,000/month</span>
+                            </div>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-gray-100">
+                            <p class="text-sm text-gray-600 line-clamp-2">Seeking an experienced Marketing Manager to lead our regional marketing efforts. You'll develop strategies, manage campaigns, and oversee a team of marketing professionals.</p>
+                        </div>
+                        <div class="mt-6">
+                            <button class="w-full bg-blue-600 hover:teal text-white px-4 py-2 rounded-md">
+                                Apply Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Job Card 3 -->
+                <div class="job-card bg-bxs rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out">
+                    <div class="p-6">
+                        <div class="flex items-start justify-between">
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900">Data Scientist</h3>
+                                <p class="text-blue-600 mt-1">AnalyticsPro</p>
+                            </div>
+                            <img src="https://via.placeholder.com/50x50?text=AP" alt="Company Logo" class="h-10 w-10 rounded-full">
+                        </div>
+                        <div class="mt-4">
+                            <div class="flex items-center text-sm text-gray-500 mb-2">
+                                <i class="fas fa-map-marker-alt mr-2"></i>
+                                <span>Riyadh, Saudi Arabia</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500 mb-2">
+                                <i class="fas fa-briefcase mr-2"></i>
+                                <span>Full-time</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="fas fa-money-bill-wave mr-2"></i>
+                                <span>$6,000 - $8,500/month</span>
+                            </div>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-gray-100">
+                            <p class="text-sm text-gray-600 line-clamp-2">Looking for a Data Scientist with expertise in machine learning and statistical modeling. You'll work with large datasets to extract insights and build predictive models for our clients.</p>
+                        </div>
+                        <div class="mt-6">
+                            <button class="w-full bg-blue-600 hover:teal text-white px-4 py-2 rounded-md">
+                                Apply Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- How It Works Section -->
+    <div class="py-12 bg-bxs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl font-bold text-center text-gray-900 mb-12" id="howItWorksTitle">How It Works</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="text-center animate-fadeIn" style="animation-delay: 0.1s;">
+                    <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-blue-100 text-blue-600 mb-4">
+                        <i class="fas fa-user-plus text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-medium text-gray-900 mb-2">Create Your Profile</h3>
+                    <p class="text-gray-600">
+                        Register as a job seeker or employer and complete your profile with all necessary details.
+                    </p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="text-center animate-fadeIn" style="animation-delay: 0.3s;">
+                    <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-blue-100 text-blue-600 mb-4">
+                        <i class="fas fa-search text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-medium text-gray-900 mb-2">Find Opportunities</h3>
+                    <p class="text-gray-600">
+                        Job seekers can browse and apply for jobs, while employers can post job listings.
+                    </p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="text-center animate-fadeIn" style="animation-delay: 0.5s;">
+                    <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-blue-100 text-blue-600 mb-4">
+                        <i class="fas fa-handshake text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-medium text-gray-900 mb-2">Connect & Succeed</h3>
+                    <p class="text-gray-600">
+                        Employers receive applications via email and can connect with qualified candidates.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <div class="bodyBCpy-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl font-bold text-center text-gray-900 mb-12" id="testimonialsTitle">Success Stories</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-bxs p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="https://via.placeholder.com/60x60?text=JS" alt="Job Seeker" class="h-12 w-12 rounded-full">
+                        <div class="ml-4">
+                            <h4 class="font-medium text-gray-900">Sarah Ahmed</h4>
+                            <p class="text-gray-600">Senior UX Designer at TechCorp</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "CareerConnect helped me find my dream job in just two weeks! The application process was so simple, and I received multiple interview requests quickly."
+                    </p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-bxs p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="https://via.placeholder.com/60x60?text=EM" alt="Employer" class="h-12 w-12 rounded-full">
+                        <div class="ml-4">
+                            <h4 class="font-medium text-gray-900">Mohammed Khan</h4>
+                            <p class="text-gray-600">HR Director at FinTech Solutions</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "We've hired over 20 talented professionals through CareerConnect. The quality of applicants is outstanding, and the platform makes recruitment effortless."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="teal text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-6" id="ctaTitle">Ready to Take the Next Step?</h2>
+            <p class="text-xl text-blue-100 max-w-3xl mx-auto mb-8" id="ctaSubtitle">
+                Whether you're looking for your next career move or searching for top talent, CareerConnect is here to help you succeed.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <button id="ctaJobSeekerBtn" class="bg-blue-800  hover:bg-blue-900 px-8 py-3 rounded-md text-lg font-medium">
+                    Job Seeker - Get Started
+                </button>
+                <button id="ctaEmployerBtn" class="bg-blue-800 hover:bg-blue-900 px-8 py-3 rounded-md text-lg font-medium">
+                    Employer - Post a Job
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">CareerConnect</h3>
+                    <p class="text-gray-400">
+                        Connecting talented professionals with great companies across the Middle East.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">For Job Seekers</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Browse Jobs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Create Profile</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Career Resources</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Job Search Tips</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">For Employers</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Post a Job</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Browse Candidates</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Recruitment Solutions</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Pricing Plans</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact Us</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-gray-400"><i class="fas fa-envelope mr-2"></i>ibra.him515@gmail.com</li>
+                        <li class="flex items-center text-gray-400"><i class="fas fa-phone mr-2"></i> +971 544652270</li>
+                        <li class="flex items-center text-gray-400"><i class="fas fa-map-marker-alt mr-2"></i> Abu Dhabi, UAE</li>
+                    </ul>
+                    <div class="mt-4 flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-700 text-center text-gray-400 text-sm">
+                <p>© 2023 CareerConnect. All rights reserved.</p>
+                <div class="mt-2">
+                    <a href="#" class="hover:text-white">Privacy Policy</a> | 
+                    <a href="#" class="hover:text-white">Terms of Service</a> | 
+                    <a href="#" class="hover:text-white">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Authentication Modals -->
+    <!-- Job Seeker Registration Modal -->
+    <div id="jobSeekerRegisterModal" class="fixed z-50 inset-0 overflow-y-auto hidden">
+        <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 transition-opacity" aria-hidden="true">
+                <div class="absolute inset-0 bg-gray-500 opacity-75"></div>
+            </div>
+            <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+            <div class="inline-block align-bottom bg-bxs rounded-lg text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-lg sm:w-full">
+                <div class="bg-bxs px-4 pt-5 pb-4 sm:p-6 sm:pb-4">
+                    <div class="sm:flex sm:items-start">
+                        <div class="mt-3 text-center sm:mt-0 sm:ml-4 sm:text-left w-full">
+                            <div class="flex justify-between items-center mb-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900" id="modalTitle">
+                                    Job Seeker Registration
+                                </h3>
+                                <button id="closeJobSeekerRegisterModal" class="text-gray-400 hover:text-gray-500">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="mt-2">
+                                <form class="space-y-4">
+                                    <div>
+                                        <label for="jsFullName" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                        <input type="text" id="jsFullName" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="jsEmail" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                        <input type="email" id="jsEmail" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="jsPhone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                                        <input type="tel" id="jsPhone" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="jsLocation" class="block text-sm font-medium text-gray-700">Location</label>
+                                        <input type="text" id="jsLocation" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="jsSummary" class="block text-sm font-medium text-gray-700">Professional Summary</label>
+                                        <textarea id="jsSummary" rows="3" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500"></textarea>
+                                    </div>
+                                    <div>
+                                        <label for="jsProfilePic" class="block text-sm font-medium text-gray-700">Profile Picture</label>
+                                        <input type="file" id="jsProfilePic" accept="image/*" class="mt-1 block w-full text-sm text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100">
+                                    </div>
+                                    <div>
+                                        <label for="jsCV" class="block text-sm font-medium text-gray-700">Upload CV (PDF or Word)</label>
+                                        <input type="file" id="jsCV" accept=".pdf,.doc,.docx" class="mt-1 block w-full text-sm text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100">
+                                    </div>
+                                    <div>
+                                        <label for="jsPassword" class="block text-sm font-medium text-gray-700">Password</label>
+                                        <input type="password" id="jsPassword" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="jsConfirmPassword" class="block text-sm font-medium text-gray-700">Confirm Password</label>
+                                        <input type="password" id="jsConfirmPassword" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div class="flex items-center">
+                                        <input id="jsTerms" name="terms" type="checkbox" class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded">
+                                        <label for="jsTerms" class="ml-2 block text-sm text-gray-700">
+                                            I agree to the <a href="#" class="text-blue-600 hover:text-blue-500">Terms of Service</a> and <a href="#" class="text-blue-600 hover:text-blue-500">Privacy Policy</a>
+                                        </label>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bodyBCpx-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse">
+                    <button type="button" id="submitJobSeekerRegister" class="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-blue-600 text-base font-medium text-white hover:teal focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 sm:ml-3 sm:w-auto sm:text-sm">
+                        Register
+                    </button>
+                    <button type="button" id="cancelJobSeekerRegister" class="mt-3 w-full inline-flex justify-center rounded-md border border-gray-300 shadow-sm px-4 py-2 bg-bxs text-base font-medium text-gray-700 hover:bodyBCfocus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 sm:mt-0 sm:ml-3 sm:w-auto sm:text-sm">
+                        Cancel
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Employer Registration Modal -->
+    <div id="employerRegisterModal" class="fixed z-50 inset-0 overflow-y-auto hidden">
+        <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 transition-opacity" aria-hidden="true">
+                <div class="absolute inset-0 bg-gray-500 opacity-75"></div>
+            </div>
+            <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+            <div class="inline-block align-bottom bg-bxs rounded-lg text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-lg sm:w-full">
+                <div class="bg-bxs px-4 pt-5 pb-4 sm:p-6 sm:pb-4">
+                    <div class="sm:flex sm:items-start">
+                        <div class="mt-3 text-center sm:mt-0 sm:ml-4 sm:text-left w-full">
+                            <div class="flex justify-between items-center mb-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900" id="modalTitle">
+                                    Employer Registration
+                                </h3>
+                                <button id="closeEmployerRegisterModal" class="text-gray-400 hover:text-gray-500">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="mt-2">
+                                <form class="space-y-4">
+                                    <div>
+                                        <label for="empCompanyName" class="block text-sm font-medium text-gray-700">Company Name</label>
+                                        <input type="text" id="empCompanyName" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="empEmail" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                        <input type="email" id="empEmail" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="empLocation" class="block text-sm font-medium text-gray-700">Company Location</label>
+                                        <input type="text" id="empLocation" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="empIndustry" class="block text-sm font-medium text-gray-700">Industry/Field</label>
+                                        <select id="empIndustry" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                            <option value="">Select Industry</option>
+                                            <option value="technology">Technology</option>
+                                            <option value="finance">Finance</option>
+                                            <option value="healthcare">Healthcare</option>
+                                            <option value="education">Education</option>
+                                            <option value="retail">Retail</option>
+                                            <option value="manufacturing">Manufacturing</option>
+                                            <option value="construction">Construction</option>
+                                            <option value="hospitality">Hospitality</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label for="empPassword" class="block text-sm font-medium text-gray-700">Password</label>
+                                        <input type="password" id="empPassword" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="empConfirmPassword" class="block text-sm font-medium text-gray-700">Confirm Password</label>
+                                        <input type="password" id="empConfirmPassword" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div class="flex items-center">
+                                        <input id="empTerms" name="terms" type="checkbox" class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded">
+                                        <label for="empTerms" class="ml-2 block text-sm text-gray-700">
+                                            I agree to the <a href="#" class="text-blue-600 hover:text-blue-500">Terms of Service</a> and <a href="#" class="text-blue-600 hover:text-blue-500">Privacy Policy</a>
+                                        </label>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bodyBCpx-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse">
+                    <button type="button" id="submitEmployerRegister" class="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-blue-600 text-base font-medium text-white hover:teal focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 sm:ml-3 sm:w-auto sm:text-sm">
+                        Register
+                    </button>
+                    <button type="button" id="cancelEmployerRegister" class="mt-3 w-full inline-flex justify-center rounded-md border border-gray-300 shadow-sm px-4 py-2 bg-bxs text-base font-medium text-gray-700 hover:bodyBCfocus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 sm:mt-0 sm:ml-3 sm:w-auto sm:text-sm">
+                        Cancel
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Job Seeker Login Modal -->
+    <div id="jobSeekerLoginModal" class="fixed z-50 inset-0 overflow-y-auto hidden">
+        <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 transition-opacity" aria-hidden="true">
+                <div class="absolute inset-0 bg-gray-500 opacity-75"></div>
+            </div>
+            <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+            <div class="inline-block align-bottom bg-bxs rounded-lg text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-md sm:w-full">
+                <div class="bg-bxs px-4 pt-5 pb-4 sm:p-6 sm:pb-4">
+                    <div class="sm:flex sm:items-start">
+                        <div class="mt-3 text-center sm:mt-0 sm:ml-4 sm:text-left w-full">
+                            <div class="flex justify-between items-center mb-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900" id="modalTitle">
+                                    Job Seeker Login
+                                </h3>
+                                <button id="closeJobSeekerLoginModal" class="text-gray-400 hover:text-gray-500">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="mt-2">
+                                <form class="space-y-4">
+                                    <div>
+                                        <label for="jsLoginEmail" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                        <input type="email" id="jsLoginEmail" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="jsLoginPassword" class="block text-sm font-medium text-gray-700">Password</label>
+                                        <input type="password" id="jsLoginPassword" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center">
+                                            <input id="jsRememberMe" name="remember-me" type="checkbox" class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded">
+                                            <label for="jsRememberMe" class="ml-2 block text-sm text-gray-700">
+                                                Remember me
+                                            </label>
+                                        </div>
+                                        <div class="text-sm">
+                                            <a href="#" class="font-medium text-blue-600 hover:text-blue-500">
+                                                Forgot your password?
+                                            </a>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bodyBCpx-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse">
+                    <button type="button" id="submitJobSeekerLogin" class="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-blue-600 text-base font-medium text-white hover:teal focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 sm:ml-3 sm:w-auto sm:text-sm">
+                        Login
+                    </button>
+                    <button type="button" id="cancelJobSeekerLogin" class="mt-3 w-full inline-flex justify-center rounded-md border border-gray-300 shadow-sm px-4 py-2 bg-bxs text-base font-medium text-gray-700 hover:bodyBCfocus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 sm:mt-0 sm:ml-3 sm:w-auto sm:text-sm">
+                        Cancel
+                    </button>
+                </div>
+                <div class="px-4 py-3 bodyBCtext-center sm:px-6">
+                    <p class="text-sm text-gray-600">
+                        Don't have an account? 
+                        <button id="switchToJobSeekerRegister" class="font-medium text-blue-600 hover:text-blue-500">
+                            Register here
+                        </button>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Employer Login Modal -->
+    <div id="employerLoginModal" class="fixed z-50 inset-0 overflow-y-auto hidden">
+        <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 transition-opacity" aria-hidden="true">
+                <div class="absolute inset-0 bg-gray-500 opacity-75"></div>
+            </div>
+            <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+            <div class="inline-block align-bottom bg-bxs rounded-lg text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-md sm:w-full">
+                <div class="bg-bxs px-4 pt-5 pb-4 sm:p-6 sm:pb-4">
+                    <div class="sm:flex sm:items-start">
+                        <div class="mt-3 text-center sm:mt-0 sm:ml-4 sm:text-left w-full">
+                            <div class="flex justify-between items-center mb-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900" id="modalTitle">
+                                    Employer Login
+                                </h3>
+                                <button id="closeEmployerLoginModal" class="text-gray-400 hover:text-gray-500">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="mt-2">
+                                <form class="space-y-4">
+                                    <div>
+                                        <label for="empLoginEmail" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                        <input type="email" id="empLoginEmail" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="empLoginPassword" class="block text-sm font-medium text-gray-700">Password</label>
+                                        <input type="password" id="empLoginPassword" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center">
+                                            <input id="empRememberMe" name="remember-me" type="checkbox" class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded">
+                                            <label for="empRememberMe" class="ml-2 block text-sm text-gray-700">
+                                                Remember me
+                                            </label>
+                                        </div>
+                                        <div class="text-sm">
+                                            <a href="#" class="font-medium text-blue-600 hover:text-blue-500">
+                                                Forgot your password?
+                                            </a>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bodyBCpx-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse">
+                    <button type="button" id="submitEmployerLogin" class="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-blue-600 text-base font-medium text-white hover:teal focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 sm:ml-3 sm:w-auto sm:text-sm">
+                        Login
+                    </button>
+                    <button type="button" id="cancelEmployerLogin" class="mt-3 w-full inline-flex justify-center rounded-md border border-gray-300 shadow-sm px-4 py-2 bg-bxs text-base font-medium text-gray-700 hover:bodyBCfocus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 sm:mt-0 sm:ml-3 sm:w-auto sm:text-sm">
+                        Cancel
+                    </button>
+                </div>
+                <div class="px-4 py-3 bodyBCtext-center sm:px-6">
+                    <p class="text-sm text-gray-600">
+                        Don't have an account? 
+                        <button id="switchToEmployerRegister" class="font-medium text-blue-600 hover:text-blue-500">
+                            Register here
+                        </button>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Job Application Modal -->
+    <div id="jobApplicationModal" class="fixed z-50 inset-0 overflow-y-auto hidden">
+        <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 transition-opacity" aria-hidden="true">
+                <div class="absolute inset-0 bg-gray-500 opacity-75"></div>
+            </div>
+            <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+            <div class="inline-block align-bottom bg-bxs rounded-lg text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-lg sm:w-full">
+                <div class="bg-bxs px-4 pt-5 pb-4 sm:p-6 sm:pb-4">
+                    <div class="sm:flex sm:items-start">
+                        <div class="mt-3 text-center sm:mt-0 sm:ml-4 sm:text-left w-full">
+                            <div class="flex justify-between items-center mb-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900" id="modalTitle">
+                                    Apply for <span id="applicationJobTitle">Senior Frontend Developer</span>
+                                </h3>
+                                <button id="closeJobApplicationModal" class="text-gray-400 hover:text-gray-500">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="mt-2">
+                                <p class="text-sm text-gray-500 mb-4">
+                                    Your profile information and CV will be sent to the employer. Make sure your information is up to date.
+                                </p>
+                                <form class="space-y-4">
+                                    <div>
+                                        <label for="applicationFullName" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                        <input type="text" id="applicationFullName" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="applicationEmail" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                        <input type="email" id="applicationEmail" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="applicationPhone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                                        <input type="tel" id="applicationPhone" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label for="applicationMessage" class="block text-sm font-medium text-gray-700">Cover Letter (Optional)</label>
+                                        <textarea id="applicationMessage" rows="4" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500"></textarea>
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700">Attachments</label>
+                                        <div class="mt-2 flex items-center">
+                                            <span id="cvFileName" class="text-sm text-gray-600">My_CV.pdf</span>
+                                            <button type="button" class="ml-4 inline-flex items-center px-3 py-1 border border-gray-300 shadow-sm text-sm leading-4 font-medium rounded-md text-gray-700 bg-bxs hover:bodyBCfocus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                                                Change CV
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bodyBCpx-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse">
+                    <button type="button" id="submitJobApplication" class="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-blue-600 text-base font-medium text-white hover:teal focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 sm:ml-3 sm:w-auto sm:text-sm">
+                        Submit Application
+                    </button>
+                    <button type="button" id="cancelJobApplication" class="mt-3 w-full inline-flex justify-center rounded-md border border-gray-300 shadow-sm px-4 py-2 bg-bxs text-base font-medium text-gray-700 hover:bodyBCfocus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 sm:mt-0 sm:ml-3 sm:w-auto sm:text-sm">
+                        Cancel
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Notification -->
+    <div id="successNotification" class="fixed z-50 top-4 right-4 max-w-sm w-full bg-green-50 border border-green-200 rounded-lg shadow-lg overflow-hidden hidden">
+        <div class="p-4">
+            <div class="flex items-start">
+                <div class="flex-shrink-0">
+                    <svg class="h-6 w-6 text-green-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <div class="ml-3 w-0 flex-1 pt-0.5">
+                    <p class="text-sm font-medium text-green-800" id="successMessage">
+                        Application submitted successfully!
+                    </p>
+                </div>
+                <div class="ml-4 flex-shrink-0 flex">
+                    <button id="closeSuccessNotification" class="bg-green-50 rounded-md inline-flex text-green-400 hover:text-green-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500">
+                        <span class="sr-only">Close</span>
+                        <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Language toggle functionality
+        const languageToggle = document.getElementById('languageToggle');
+        const arabicElements = [
+            'heroTitle', 'heroSubtitle', 'searchTitle', 'featuredJobsTitle',
+            'howItWorksTitle', 'testimonialsTitle', 'ctaTitle', 'ctaSubtitle'
+        ];
+        
+        let currentLanguage = 'en';
+        
+        languageToggle.addEventListener('click', () => {
+            currentLanguage = currentLanguage === 'en' ? 'ar' : 'en';
+            
+            if (currentLanguage === 'ar') {
+                // Switch to Arabic
+                document.body.classList.add('rtl');
+                document.getElementById('heroTitle').textContent = 'ابحث عن وظيفة أحلامك اليوم';
+                document.getElementById('heroSubtitle').textContent = 'انضم إلى آلاف الشركات والباحثين عن عمل الذين يتواصلون من خلال منصتنا. سواء كنت تبحث عن موظفين أو تبحث عن عمل، نحن هنا لمساعدتك.';
+                document.getElementById('searchTitle').textContent = 'ابحث عن فرصتك القادمة';
+                document.getElementById('featuredJobsTitle').textContent = 'وظائف مميزة';
+                document.getElementById('howItWorksTitle').textContent = 'كيف تعمل المنصة';
+                document.getElementById('testimonialsTitle').textContent = 'قصص نجاح';
+                document.getElementById('ctaTitle').textContent = 'هل أنت مستعد لاتخاذ الخطوة التالية؟';
+                document.getElementById('ctaSubtitle').textContent = 'سواء كنت تبحث عن خطوتك المهنية التالية أو تبحث عن أفضل المواهب، منصة CareerConnect هنا لمساعدتك على النجاح.';
+            } else {
+                // Switch to English
+                document.body.classList.remove('rtl');
+                document.getElementById('heroTitle').textContent = 'Find Your Dream Job Today';
+                document.getElementById('heroSubtitle').textContent = 'Join thousands of companies and job seekers connecting through our platform. Whether you\'re hiring or looking for work, we\'ve got you covered.';
+                document.getElementById('searchTitle').textContent = 'Find Your Next Opportunity';
+                document.getElementById('featuredJobsTitle').textContent = 'Featured Jobs';
+                document.getElementById('howItWorksTitle').textContent = 'How It Works';
+                document.getElementById('testimonialsTitle').textContent = 'Success Stories';
+                document.getElementById('ctaTitle').textContent = 'Ready to Take the Next Step?';
+                document.getElementById('ctaSubtitle').textContent = 'Whether you\'re looking for your next career move or searching for top talent, CareerConnect is here to help you succeed.';
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            const expanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+            mobileMenuBtn.setAttribute('aria-expanded', !expanded);
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Modal toggles
+        const modals = {
+            jobSeekerRegister: {
+                openBtn: document.getElementById('jobSeekerRegisterBtn'),
+                openBtn2: document.getElementById('ctaJobSeekerBtn'),
+                openBtn3: document.getElementById('switchToJobSeekerRegister'),
+                modal: document.getElementById('jobSeekerRegisterModal'),
+                closeBtn: document.getElementById('closeJobSeekerRegisterModal'),
+                cancelBtn: document.getElementById('cancelJobSeekerRegister')
+            },
+            employerRegister: {
+                openBtn: document.getElementById('employerRegisterBtn'),
+                openBtn2: document.getElementById('ctaEmployerBtn'),
+                openBtn3: document.getElementById('switchToEmployerRegister'),
+                modal: document.getElementById('employerRegisterModal'),
+                closeBtn: document.getElementById('closeEmployerRegisterModal'),
+                cancelBtn: document.getElementById('cancelEmployerRegister')
+            },
+            jobSeekerLogin: {
+                openBtn: document.getElementById('jobSeekerLoginBtn'),
+                modal: document.getElementById('jobSeekerLoginModal'),
+                closeBtn: document.getElementById('closeJobSeekerLoginModal'),
+                cancelBtn: document.getElementById('cancelJobSeekerLogin')
+            },
+            employerLogin: {
+                openBtn: document.getElementById('employerLoginBtn'),
+                modal: document.getElementById('employerLoginModal'),
+                closeBtn: document.getElementById('closeEmployerLoginModal'),
+                cancelBtn: document.getElementById('cancelEmployerLogin')
+            },
+            jobApplication: {
+                openBtn: document.querySelectorAll('[id^="applyNowBtn"]'),
+                modal: document.getElementById('jobApplicationModal'),
+                closeBtn: document.getElementById('closeJobApplicationModal'),
+                cancelBtn: document.getElementById('cancelJobApplication')
+            }
+        };
+
+        // Function to handle modal open/close
+        function setupModal(modalConfig) {
+            if (modalConfig.openBtn) {
+                if (modalConfig.openBtn.length) {
+                    // Handle multiple buttons (like apply now buttons)
+                    modalConfig.openBtn.forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            modalConfig.modal.classList.remove('hidden');
+                            document.body.classList.add('overflow-hidden');
+                        });
+                    });
+                } else {
+                    modalConfig.openBtn.addEventListener('click', () => {
+                        modalConfig.modal.classList.remove('hidden');
+                        document.body.classList.add('overflow-hidden');
+                    });
+                }
+            }
+            
+            if (modalConfig.openBtn2) {
+                modalConfig.openBtn2.addEventListener('click', () => {
+                    modalConfig.modal.classList.remove('hidden');
+                    document.body.classList.add('overflow-hidden');
+                });
+            }
+            
+            if (modalConfig.openBtn3) {
+                modalConfig.openBtn3.addEventListener('click', () => {
+                    // Close current modal and open the target one
+                    if (modalConfig === modals.jobSeekerLogin) {
+                        modals.jobSeekerLogin.modal.classList.add('hidden');
+                        modals.jobSeekerRegister.modal.classList.remove('hidden');
+                    } else if (modalConfig === modals.employerLogin) {
+                        modals.employerLogin.modal.classList.add('hidden');
+                        modals.employerRegister.modal.classList.remove('hidden');
+                    }
+                });
+            }
+
+            modalConfig.closeBtn.addEventListener('click', () => {
+                modalConfig.modal.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+            });
+
+            modalConfig.cancelBtn.addEventListener('click', () => {
+                modalConfig.modal.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+            });
+        }
+
+        // Initialize all modals
+        Object.values(modals).forEach(setupModal);
+
+        // Close modal when clicking outside
+        window.addEventListener('click', (event) => {
+            Object.values(modals).forEach(config => {
+                if (event.target === config.modal) {
+                    config.modal.classList.add('hidden');
+                    document.body.classList.remove('overflow-hidden');
+                }
+            });
+        });
+
+        // Form submissions
+        document.getElementById('submitJobSeekerRegister').addEventListener('click', (e) => {
+            e.preventDefault();
+            // Here you would normally handle form submission
+            modals.jobSeekerRegister.modal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+            showSuccessNotification('Registration successful! Welcome to CareerConnect.');
+        });
+
+        document.getElementById('submitEmployerRegister').addEventListener('click', (e) => {
+            e.preventDefault();
+            // Here you would normally handle form submission
+            modals.employerRegister.modal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+            showSuccessNotification('Registration successful! Welcome to CareerConnect.');
+        });
+
+        document.getElementById('submitJobSeekerLogin').addEventListener('click', (e) => {
+            e.preventDefault();
+            // Here you would normally handle form submission
+            modals.jobSeekerLogin.modal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+            showSuccessNotification('Login successful! Welcome back.');
+        });
+
+        document.getElementById('submitEmployerLogin').addEventListener('click', (e) => {
+            e.preventDefault();
+            // Here you would normally handle form submission
+            modals.employerLogin.modal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+            showSuccessNotification('Login successful! Welcome back.');
+        });
+
+        document.getElementById('submitJobApplication').addEventListener('click', (e) => {
+            e.preventDefault();
+            // Here you would normally handle form submission
+            modals.jobApplication.modal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+            showSuccessNotification('Application submitted successfully! The employer will contact you soon.');
+        });
+
+        // Success notification
+        function showSuccessNotification(message) {
+            const notification = document.getElementById('successNotification');
+            const messageElement = document.getElementById('successMessage');
+            
+            messageElement.textContent = message;
+            notification.classList.remove('hidden');
+            
+            setTimeout(() => {
+                notification.classList.add('hidden');
+            }, 5000);
+        }
+
+        document.getElementById('closeSuccessNotification').addEventListener('click', () => {
+            document.getElementById('successNotification').classList.add('hidden');
+        });
+
+        // Search functionality
+        document.getElementById('searchJobsBtn').addEventListener('click', () => {
+            const jobTitle = document.getElementById('jobTitle').value;
+            const location = document.getElementById('location').value;
+            const jobType = document.getElementById('jobType').value;
+            
+            // Here you would normally handle the search
+            console.log(`Searching for: ${jobTitle} in ${location} (${jobType})`);
+            showSuccessNotification(`Showing results for: ${jobTitle || 'All jobs'} in ${location || 'All locations'} (${jobType || 'All types'})`);
+        });
+
+        // Apply Now buttons
+        const applyButtons = document.querySelectorAll('.job-card button');
+        applyButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const jobCard = button.closest('.job-card');
+                const jobTitle = jobCard.querySelector('h3').textContent;
+                const companyName = jobCard.querySelector('p.text-blue-600').textContent;
+                
+                document.getElementById('applicationJobTitle').textContent = jobTitle;
+                modals.jobApplication.modal.classList.remove('hidden');
+                document.body.classList.add('overflow-hidden');
+            });
+        });
+    </script>
+</body>
+</html>

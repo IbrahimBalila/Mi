@@ -1,0 +1,50 @@
+
+        .language-switcher {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+        .job-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .auth-container {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        .nav-link:hover::after {
+            content: '';
+            display: block;
+            width: 100%;
+            height: 2px;
+            background: #3b82f6;
+            margin-top: 2px;
+        }
+        .dashboard-card:hover {
+            background-color: #f8fafc;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeIn {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+        .rtl {
+            direction: rtl;
+        }
+
+.teal {
+    background-color: #006d67fa;
+}
+
+
+.bg-bxs{
+opacity:1;
+    background-color: #00808017 ;
+}
+
+h3.text-lg.font-semibold.text-gray-900
+ {
+    color: teal;
+}
